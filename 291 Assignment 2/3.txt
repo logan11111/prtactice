@@ -1,0 +1,3 @@
+-- Question 3 Hepfner
+
+Returns number of movie titles that are in both IMDB and NPHD movies, have greater than average IMDB votes, and are streamed by both Netflix and PrimeVideo. 

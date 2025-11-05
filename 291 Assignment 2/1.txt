@@ -1,0 +1,3 @@
+-- Question 1 Hepfner
+
+Returns year and the number of movies in a year which are present in both tables and the revenue is unknown, the years are ordered in descending order based on the amount of movies that are unknown that year.
